@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html, body, #root {
+height: 100%;
+}
+
+.bg-soft {
+background: linear-gradient(180deg, rgba(252, 231, 243, 0.2), rgba(232, 244, 255, 0.2));
+}
